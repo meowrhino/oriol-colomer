@@ -3,7 +3,10 @@
   "title": "LISTEN – visualizers",
   "date": "2026-02-13",
   "client": "xicu",
-  "tags": ["vs", "dc"],
+  "tags": [
+    "vs",
+    "dc"
+  ],
   "subheader": {
     "en": "Song visualizers + Lyric videos",
     "es": "Visualizers + lyric videos",
@@ -24,8 +27,14 @@
     ]
   },
   "credits": [
-    {"role": "edit", "name": "oriol colomer"},
-    {"role": "photo", "name": "guillermo solas"}
+    {
+      "role": "edit",
+      "name": "oriol colomer"
+    },
+    {
+      "role": "photo",
+      "name": "guillermo solas"
+    }
   ],
   "url": "https://www.youtube.com/watch?v=KoBBsKgxERA"
 }

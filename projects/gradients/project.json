@@ -3,16 +3,26 @@
   "title": "Gradients",
   "date": "2025-03-05",
   "client": "Personal project",
-  "tags": ["vs"],
+  "tags": [
+    "vs"
+  ],
   "subheader": {
     "en": "Abstract visuals",
     "es": "Visuales abstractos",
     "ca": "Visuals abstractes"
   },
   "text": {
-    "en": ["Abstract visuals."],
-    "es": ["Visuales abstractos."],
-    "ca": ["Visuals abstractes."]
+    "en": [
+      "Abstract visuals."
+    ],
+    "es": [
+      "Visuales abstractos."
+    ],
+    "ca": [
+      "Visuals abstractes."
+    ]
   },
-  "cover": ["1"]
+  "cover": [
+    "1"
+  ]
 }

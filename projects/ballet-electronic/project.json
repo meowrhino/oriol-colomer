@@ -3,7 +3,9 @@
   "title": "ballet electrònic",
   "date": "2025-04-12",
   "client": "Personal project",
-  "tags": ["rs"],
+  "tags": [
+    "rs"
+  ],
   "subheader": {
     "en": "Postgrau en Escena i Tecnologia Digital @ Institut del Teatre",
     "es": "Posgrado en Escena y Tecnología Digital @ Institut del Teatre",
@@ -27,12 +29,32 @@
     ]
   },
   "credits": [
-    {"role": "", "name": "Oriol Colomer @oriolonbass"},
-    {"role": "", "name": "Clàudia Aguiló @claguilo"},
-    {"role": "", "name": "Miguel Pintre @miguelpintre"},
-    {"role": "", "name": "Júlia Vives @julialanglei"},
-    {"role": "residency location", "name": "El Graner - centre de creació de dansa i arts vives (Barcelona) @granerbcn"},
-    {"role": "management", "name": "Institut del Teatre (Barcelona) @postgrau_escena_tecnologia"}
+    {
+      "role": "",
+      "name": "Oriol Colomer @oriolonbass"
+    },
+    {
+      "role": "",
+      "name": "Clàudia Aguiló @claguilo"
+    },
+    {
+      "role": "",
+      "name": "Miguel Pintre @miguelpintre"
+    },
+    {
+      "role": "",
+      "name": "Júlia Vives @julialanglei"
+    },
+    {
+      "role": "residency location",
+      "name": "El Graner - centre de creació de dansa i arts vives (Barcelona) @granerbcn"
+    },
+    {
+      "role": "management",
+      "name": "Institut del Teatre (Barcelona) @postgrau_escena_tecnologia"
+    }
   ],
-  "cover": ["1"]
+  "cover": [
+    "1"
+  ]
 }

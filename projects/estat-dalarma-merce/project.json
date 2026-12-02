@@ -3,7 +3,10 @@
   "title": "ESTAT D'ALARMA – MERCÈ",
   "date": "2025-05-08",
   "client": "MERCÈ",
-  "tags": ["vs", "dc"],
+  "tags": [
+    "vs",
+    "dc"
+  ],
   "subheader": {
     "en": "Music Video. Virtual Production",
     "es": "Videoclip. Producción virtual",
@@ -24,14 +27,37 @@
     ]
   },
   "credits": [
-    {"role": "recording, lyrics & production", "name": "MERCÈ @merce.segura"},
-    {"role": "mix & master", "name": "Aleixin @aleixin"},
-    {"role": "label", "name": "Luup Records @luuprecords"},
-    {"role": "video", "name": "vertebra studios @vertebrastudios"},
-    {"role": "virtual production: environment, lighting, camera & animation", "name": "Oriol Colomer @oriolonbass"},
-    {"role": "3d assets", "name": "Simón Langa @samescar.exe"},
-    {"role": "metahuman", "name": "MERCÈ @merce.segura"}
+    {
+      "role": "recording, lyrics & production",
+      "name": "MERCÈ @merce.segura"
+    },
+    {
+      "role": "mix & master",
+      "name": "Aleixin @aleixin"
+    },
+    {
+      "role": "label",
+      "name": "Luup Records @luuprecords"
+    },
+    {
+      "role": "video",
+      "name": "vertebra studios @vertebrastudios"
+    },
+    {
+      "role": "virtual production: environment, lighting, camera & animation",
+      "name": "Oriol Colomer @oriolonbass"
+    },
+    {
+      "role": "3d assets",
+      "name": "Simón Langa @samescar.exe"
+    },
+    {
+      "role": "metahuman",
+      "name": "MERCÈ @merce.segura"
+    }
   ],
   "url": "https://www.youtube.com/watch?v=nzBoueMbhOE",
-  "cover": ["thumb"]
+  "cover": [
+    "thumb"
+  ]
 }

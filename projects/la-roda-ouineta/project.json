@@ -3,7 +3,10 @@
   "title": "La Roda - Ouineta",
   "date": "2026-04-10",
   "client": "Ouineta",
-  "tags": ["vs", "dc"],
+  "tags": [
+    "vs",
+    "dc"
+  ],
   "subheader": {
     "en": "Concert Visuals - Gira Verificada 2026",
     "es": "Visuales de directo — Gira Verificada 2026",
@@ -21,8 +24,13 @@
     ]
   },
   "credits": [
-    {"role": "edit", "name": "oriol colomer"}
+    {
+      "role": "edit",
+      "name": "oriol colomer"
+    }
   ],
   "url": "https://www.youtube.com/watch?v=qnSf366ULiw",
-  "cover": ["thumb"]
+  "cover": [
+    "thumb"
+  ]
 }

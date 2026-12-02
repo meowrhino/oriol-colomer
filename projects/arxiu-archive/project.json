@@ -3,7 +3,9 @@
   "title": "arxiu (archive)",
   "date": "2025-06-20",
   "client": "Personal project",
-  "tags": ["rs"],
+  "tags": [
+    "rs"
+  ],
   "subheader": {
     "en": "Postgrau en Escena i Tecnologia Digital @ Institut del Teatre",
     "es": "Posgrado en Escena y Tecnología Digital @ Institut del Teatre",
@@ -24,5 +26,7 @@
     ]
   },
   "url": "https://github.com/ics-de/arxiu",
-  "cover": ["thumb"]
+  "cover": [
+    "thumb"
+  ]
 }

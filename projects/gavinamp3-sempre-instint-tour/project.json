@@ -3,7 +3,9 @@
   "title": "SEMPRE PER INSTINT TOUR",
   "date": "2026-01-28",
   "client": "gavina.mp3",
-  "tags": ["lx"],
+  "tags": [
+    "lx"
+  ],
   "subheader": {
     "en": "Lighting design & operation",
     "es": "Diseño y operación de iluminación",
@@ -21,8 +23,16 @@
     ]
   },
   "credits": [
-    {"role": "lighting design & operation", "name": "oriol colomer @oriolonbass"},
-    {"role": "lighting design & operation", "name": "clàudia aguiló @claguilo"}
+    {
+      "role": "lighting design & operation",
+      "name": "oriol colomer @oriolonbass"
+    },
+    {
+      "role": "lighting design & operation",
+      "name": "clàudia aguiló @claguilo"
+    }
   ],
-  "cover": ["1"]
+  "cover": [
+    "1"
+  ]
 }

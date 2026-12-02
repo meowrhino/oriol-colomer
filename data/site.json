@@ -5,7 +5,11 @@
   "short": "oriol colomer",
   "url": "https://oriolcolomerdelgado.com",
   "lang": "en",
-  "langs": ["ca", "es", "en"],
+  "langs": [
+    "ca",
+    "es",
+    "en"
+  ],
   "email": "oriolcolomerdelgado@gmail.com",
   "social": [
     "https://instagram.com/oriolonbass",
@@ -15,7 +19,10 @@
     "https://www.linkedin.com/in/oriolcolomerdelgado/"
   ],
   "autoEnter": 8000,
-  "tunnel": { "card": 42, "cardMobile": 76 },
+  "tunnel": {
+    "card": 42,
+    "cardMobile": 76
+  },
   "tagline": {
     "en": "lighting design, visuals and creative direction. barcelona.",
     "es": "diseño de iluminación, visuales y dirección creativa. barcelona.",
@@ -46,28 +53,95 @@
     },
     "lab": {
       "name": "lab",
-      "projects": ["digital-gallery", "commexp"]
+      "projects": [
+        "digital-gallery",
+        "commexp"
+      ]
     }
   },
   "menu": {
-    "credits": {"en": "credits", "es": "créditos", "ca": "crèdits"},
-    "watch": {"en": "watch", "es": "ver", "ca": "veure"},
-    "all": {"en": "all", "es": "todo", "ca": "tot"},
-    "project": {"en": "project", "es": "proyecto", "ca": "projecte"},
-    "byDate": {"en": "date", "es": "fecha", "ca": "data"},
-    "byClient": {"en": "client", "es": "cliente", "ca": "client"},
-    "tags": {"en": "tags", "es": "tags", "ca": "tags"},
-    "tunnel": {"en": "tunnel", "es": "túnel", "ca": "túnel"},
-    "list": {"en": "list", "es": "lista", "ca": "llista"},
-    "aria": {
-      "lang": {"en": "language", "es": "idioma", "ca": "idioma"},
-      "view": {"en": "view", "es": "vista", "ca": "vista"},
-      "projects": {"en": "projects", "es": "proyectos", "ca": "projectes"}
+    "credits": {
+      "en": "credits",
+      "es": "créditos",
+      "ca": "crèdits"
     },
-    "mail": {"en": "email", "es": "email", "ca": "email"},
-    "tipo": {"en": "switch to orioldings", "es": "cambiar a orioldings", "ca": "canviar a orioldings"},
-    "tema": {"en": "dark mode", "es": "modo oscuro", "ca": "mode fosc"},
-    "back": {"en": "back", "es": "volver", "ca": "tornar"},
+    "watch": {
+      "en": "watch",
+      "es": "ver",
+      "ca": "veure"
+    },
+    "all": {
+      "en": "all",
+      "es": "todo",
+      "ca": "tot"
+    },
+    "project": {
+      "en": "project",
+      "es": "proyecto",
+      "ca": "projecte"
+    },
+    "byDate": {
+      "en": "date",
+      "es": "fecha",
+      "ca": "data"
+    },
+    "byClient": {
+      "en": "client",
+      "es": "cliente",
+      "ca": "client"
+    },
+    "tags": {
+      "en": "tags",
+      "es": "tags",
+      "ca": "tags"
+    },
+    "tunnel": {
+      "en": "tunnel",
+      "es": "túnel",
+      "ca": "túnel"
+    },
+    "list": {
+      "en": "list",
+      "es": "lista",
+      "ca": "llista"
+    },
+    "aria": {
+      "lang": {
+        "en": "language",
+        "es": "idioma",
+        "ca": "idioma"
+      },
+      "view": {
+        "en": "view",
+        "es": "vista",
+        "ca": "vista"
+      },
+      "projects": {
+        "en": "projects",
+        "es": "proyectos",
+        "ca": "projectes"
+      }
+    },
+    "mail": {
+      "en": "email",
+      "es": "email",
+      "ca": "email"
+    },
+    "tipo": {
+      "en": "switch to orioldings",
+      "es": "cambiar a orioldings",
+      "ca": "canviar a orioldings"
+    },
+    "tema": {
+      "en": "dark mode",
+      "es": "modo oscuro",
+      "ca": "mode fosc"
+    },
+    "back": {
+      "en": "back",
+      "es": "volver",
+      "ca": "tornar"
+    },
     "notFound": {
       "en": "this page doesn't exist.",
       "es": "esta página no existe.",

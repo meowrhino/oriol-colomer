@@ -3,7 +3,10 @@
   "title": "Radio Coral",
   "date": "2025-06-22",
   "client": "Cabiria",
-  "tags": ["lx", "xy"],
+  "tags": [
+    "lx",
+    "xy"
+  ],
   "subheader": {
     "en": "Lighting & Scenography",
     "es": "Iluminación y escenografía",
@@ -27,14 +30,40 @@
     ]
   },
   "credits": [
-    {"role": "scenography & creative direction", "name": "@claguilo"},
-    {"role": "lighting design", "name": "@julialanglei @claguilo @miguelpintre"},
-    {"role": "programming", "name": "@oriolonbass"},
-    {"role": "live lighting", "name": "@miguelpintre @oriolonbass @claguilo"},
-    {"role": "photography", "name": "@julialanglei"},
-    {"role": "music", "name": "@cabiriamix @bonitx__ @saxedupons"},
-    {"role": "management", "name": "@booking_fee"},
-    {"role": "venue", "name": "@lanaubcn"}
+    {
+      "role": "scenography & creative direction",
+      "name": "@claguilo"
+    },
+    {
+      "role": "lighting design",
+      "name": "@julialanglei @claguilo @miguelpintre"
+    },
+    {
+      "role": "programming",
+      "name": "@oriolonbass"
+    },
+    {
+      "role": "live lighting",
+      "name": "@miguelpintre @oriolonbass @claguilo"
+    },
+    {
+      "role": "photography",
+      "name": "@julialanglei"
+    },
+    {
+      "role": "music",
+      "name": "@cabiriamix @bonitx__ @saxedupons"
+    },
+    {
+      "role": "management",
+      "name": "@booking_fee"
+    },
+    {
+      "role": "venue",
+      "name": "@lanaubcn"
+    }
   ],
-  "cover": ["thumb"]
+  "cover": [
+    "thumb"
+  ]
 }

@@ -3,7 +3,9 @@
   "title": "LeChatelier @ Sala Apolo [2]",
   "date": "2025-10-23",
   "client": "LeChatelier",
-  "tags": ["lx"],
+  "tags": [
+    "lx"
+  ],
   "subheader": {
     "en": "Lighting design & operation",
     "es": "Diseño y operación de iluminación",
@@ -21,7 +23,13 @@
     ]
   },
   "credits": [
-    {"role": "lighting design", "name": "oriol colomer & clàudia aguiló"},
-    {"role": "photography", "name": "@conamorirene"}
+    {
+      "role": "lighting design",
+      "name": "oriol colomer & clàudia aguiló"
+    },
+    {
+      "role": "photography",
+      "name": "@conamorirene"
+    }
   ]
 }

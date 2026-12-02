@@ -14,8 +14,14 @@
     "es": [
       "pieza interactiva hecha en unity. funciona aquí mismo, en el navegador: haz clic y explora."
     ],
-    "ca": ["peça interactiva feta amb unity. funciona aquí mateix, al navegador: fes clic i explora."]
+    "ca": [
+      "peça interactiva feta amb unity. funciona aquí mateix, al navegador: fes clic i explora."
+    ]
   },
-  "cover": ["thumb"],
-  "photos": ["web/index.html"]
+  "cover": [
+    "thumb"
+  ],
+  "photos": [
+    "web/index.html"
+  ]
 }

@@ -3,7 +3,10 @@
   "title": "u n me bby – xicu",
   "date": "2025-11-21",
   "client": "xicu",
-  "tags": ["vs", "dc"],
+  "tags": [
+    "vs",
+    "dc"
+  ],
   "subheader": {
     "en": "Music video | Direction, editing & VFX",
     "es": "Videoclip | Dirección, montaje y VFX",
@@ -25,12 +28,29 @@
       "role": "direction oriol colomer (@oriolonbass) & guillermo solas (@guillermo.solas)",
       "name": ""
     },
-    {"role": "direction of photography & lighting souto (@souto_____)", "name": ""},
-    {"role": "editing & vfx oriol colomer (@oriolonbass)", "name": ""},
-    {"role": "production guillermo solas (@guillermo.solas)", "name": ""},
-    {"role": "colour souto (@souto_____)", "name": ""},
-    {"role": "music xicu (@xicu__)", "name": ""}
+    {
+      "role": "direction of photography & lighting souto (@souto_____)",
+      "name": ""
+    },
+    {
+      "role": "editing & vfx oriol colomer (@oriolonbass)",
+      "name": ""
+    },
+    {
+      "role": "production guillermo solas (@guillermo.solas)",
+      "name": ""
+    },
+    {
+      "role": "colour souto (@souto_____)",
+      "name": ""
+    },
+    {
+      "role": "music xicu (@xicu__)",
+      "name": ""
+    }
   ],
   "url": "https://www.youtube.com/watch?v=tHU8d8UUBMU",
-  "cover": ["thumb"]
+  "cover": [
+    "thumb"
+  ]
 }

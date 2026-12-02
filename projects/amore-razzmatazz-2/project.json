@@ -3,7 +3,10 @@
   "title": "AMORE @ Razzmatazz 2",
   "date": "2025-03-13",
   "client": "AMORE",
-  "tags": ["lx", "vs"],
+  "tags": [
+    "lx",
+    "vs"
+  ],
   "subheader": {
     "en": "Lighting design & concert visuals",
     "es": "Diseño de iluminación y visuales de directo",
@@ -21,14 +24,40 @@
     ]
   },
   "credits": [
-    {"role": "coreography", "name": "@viritualove"},
-    {"role": "coreography assistant", "name": "@mariona.ona"},
-    {"role": "video recording", "name": "@sashabiniabenarie"},
-    {"role": "dancers", "name": "@mariona.ona @nurialozzano @auro.elena"},
-    {"role": "lighting & visuals", "name": "@claguilo @oriolonbass"},
-    {"role": "styling", "name": "@agustinapirizc"},
-    {"role": "video production", "name": "@fomotrauma"},
-    {"role": "photography", "name": "@armandcarrillo_"}
+    {
+      "role": "coreography",
+      "name": "@viritualove"
+    },
+    {
+      "role": "coreography assistant",
+      "name": "@mariona.ona"
+    },
+    {
+      "role": "video recording",
+      "name": "@sashabiniabenarie"
+    },
+    {
+      "role": "dancers",
+      "name": "@mariona.ona @nurialozzano @auro.elena"
+    },
+    {
+      "role": "lighting & visuals",
+      "name": "@claguilo @oriolonbass"
+    },
+    {
+      "role": "styling",
+      "name": "@agustinapirizc"
+    },
+    {
+      "role": "video production",
+      "name": "@fomotrauma"
+    },
+    {
+      "role": "photography",
+      "name": "@armandcarrillo_"
+    }
   ],
-  "cover": ["thumb"]
+  "cover": [
+    "thumb"
+  ]
 }

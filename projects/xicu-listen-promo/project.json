@@ -3,8 +3,15 @@
   "title": "LISTEN – promo",
   "date": "2026-03-11",
   "client": "xicu",
-  "tags": ["vs", "dc"],
-  "subheader": {"en": "Promotional content", "es": "Contenido promocional", "ca": "Contingut promocional"},
+  "tags": [
+    "vs",
+    "dc"
+  ],
+  "subheader": {
+    "en": "Promotional content",
+    "es": "Contenido promocional",
+    "ca": "Contingut promocional"
+  },
   "text": {
     "en": [
       "Advertisement video to promote xicu's concert in Barcelona to present the artist's new album LISTEN. Recorded using a SONY digital tape handycam (Mini-DV) and then digitalized. Edited in Davinci Resolve and VFX done using Adobe After Effects. Graphics designed and created in Affinity Photo.",
@@ -20,8 +27,14 @@
     ]
   },
   "credits": [
-    {"role": "talent", "name": "xicu, vida salzano"},
-    {"role": "direction, editing & gfx", "name": "oriol colomer"}
+    {
+      "role": "talent",
+      "name": "xicu, vida salzano"
+    },
+    {
+      "role": "direction, editing & gfx",
+      "name": "oriol colomer"
+    }
   ],
   "url": "https://youtu.be/8Sa7vvJxJzc"
 }

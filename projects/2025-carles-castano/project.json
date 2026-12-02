@@ -3,7 +3,9 @@
   "title": "*****2025/... – Carles Castaño",
   "date": "2025-02-27",
   "client": "Carles Castaño",
-  "tags": ["vs"],
+  "tags": [
+    "vs"
+  ],
   "subheader": {
     "en": "Immersive experience",
     "es": "Experiencia inmersiva",
@@ -30,13 +32,36 @@
     ]
   },
   "credits": [
-    {"role": "concept & direction", "name": "@c4158chestnut3olive3"},
-    {"role": "3d & animation", "name": "@vertebrastudios @oriolonbass @d4rk1r4"},
-    {"role": "programming", "name": "@_pepinillo"},
-    {"role": "production & management", "name": "@serviciosinmersivos"},
-    {"role": "hosting", "name": "@hyperhouse.art"}
+    {
+      "role": "concept & direction",
+      "name": "@c4158chestnut3olive3"
+    },
+    {
+      "role": "3d & animation",
+      "name": "@vertebrastudios @oriolonbass @d4rk1r4"
+    },
+    {
+      "role": "programming",
+      "name": "@_pepinillo"
+    },
+    {
+      "role": "production & management",
+      "name": "@serviciosinmersivos"
+    },
+    {
+      "role": "hosting",
+      "name": "@hyperhouse.art"
+    }
   ],
   "url": "https://youtu.be/bsMEaFVIGpw",
-  "cover": ["thumb"],
-  "photos": ["thumb", "1", "2", "3", "4"]
+  "cover": [
+    "thumb"
+  ],
+  "photos": [
+    "thumb",
+    "1",
+    "2",
+    "3",
+    "4"
+  ]
 }
