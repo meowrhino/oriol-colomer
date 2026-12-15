@@ -1,7 +1,8 @@
 /* ============================================================
    La portada: la bola.
    ------------------------------------------------------------
-   Clic en cualquier sitio y entras al tunel: la portada se funde.
+   Clic en cualquier sitio y entras al tunel: el brillo de la bola se
+   come las sombras y la portada se funde.
    Si nadie hace nada, se entra sola a los pocos segundos
    (data-auto, que sale de "entradaAuto" en data/site.json).
 
@@ -85,11 +86,20 @@ if (ojo && destino) {
     if (yendo || otroControl(e)) return;
     yendo = true;
     if (seco) { location.href = destino; return; }
-    document.body.classList.add('entrando');          // la portada se funde
-    // work llega tapada y se destapa, como al ir de una pagina a otra (js/transicion.js)
-    try { sessionStorage.setItem('transicion', '{}'); } catch {}
-    setTimeout(() => { location.href = destino; }, ms('--fundido'));
+    document.body.classList.add('entrando');          // brilla y la portada se funde
+    // work llega sin tapar, con los puntos del fondo, y lo suyo aparece
+    // encima (.entrada: build/paginas.mjs y css/style.css)
+    try { sessionStorage.setItem('entrada', '1'); } catch {}
+    setTimeout(() => { location.href = destino; }, ms('--brillar') + ms('--fundido'));
   }
+
+  // Con atras, el navegador puede devolver la portada tal cual se quedo al
+  // irse: fundida y con la bola toda luz. Se deja como al llegar.
+  addEventListener('pageshow', e => {
+    if (!e.persisted) return;
+    yendo = false;
+    document.body.classList.remove('entrando');
+  });
 
   // solo el boton principal y sin teclas: el derecho abre el menu del
   // enlace y cmd/ctrl/shift lo abren aparte, sin irse de aqui

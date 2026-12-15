@@ -103,6 +103,14 @@ if (cv && cv.getContext) {
 
   const T0 = sorteo();
 
+  /* Y al irse se apunta por donde iba, para que la pagina siguiente siga
+     desde ahi y el fondo no salte (sobre todo de la portada a work, donde
+     los puntos se quedan: js/welcome.js). */
+  let tAhora = T0;
+  addEventListener('pagehide', () => {
+    try { sessionStorage.setItem('fondo', String(tAhora)); } catch { /* sin almacenamiento, salta */ }
+  });
+
   /* ---- lienzo ---------------------------------------------- */
   let an = 0, al = 0, tinta = '226,226,226';
   function medir() {
@@ -120,6 +128,7 @@ if (cv && cv.getContext) {
   const ALCANCE = 240;
 
   function pintar(t) {
+    tAhora = t;
     ctx.clearRect(0, 0, an, al);
     const cols = Math.ceil(an / PASO) + 1, filas = Math.ceil(al / PASO) + 1;
 

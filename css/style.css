@@ -68,8 +68,10 @@
      paginacion nunca se pegan, por corta que sea la media del proyecto. */
   --aire: clamp(44px, 5vw, 96px);
 
-  /* La entrada al tunel: la portada se funde. welcome.js lo lee para
-     saber cuando navegar. */
+  /* La entrada al tunel: el brillo de la bola se come las sombras
+     (--brillar) y luego la portada se funde (--fundido). welcome.js los
+     lee para saber cuando navegar. */
+  --brillar:  900ms;
   --fundido:  480ms;
 
   font-size: 16px;
@@ -256,20 +258,31 @@ html.wingdings .langs, html.wingdings .langs *{ font-family: Helvetica, 'Helveti
   aspect-ratio:1; border-radius:50%;
   translate:-50% -50%;
   --gx: 50%; --gy: 50%;   /* el brillo en el centro; welcome.js lo mueve */
-  background: radial-gradient(circle at var(--gx) var(--gy), var(--luz-bola) 0%, var(--tono-bola) 82%);
+  background: radial-gradient(circle at var(--gx) var(--gy), var(--luz-bola) var(--brillo), var(--tono-bola) calc(var(--brillo) + 82%));
 }
+/* Lo que ocupa el brillo: 0 en reposo; al entrar crece hasta que la bola
+   es toda luz (manu, 2026-12-15). @property, para que se pueda animar. */
+@property --brillo{ syntax:'<percentage>'; inherits:false; initial-value:0%; }
 
 .eye .name{
   margin:0; font-weight:400; color: var(--ink-soft);
   font-size: clamp(17px, 1.55vw, 24px); letter-spacing:.005em;
 }
 
-/* Salida: la portada se funde. Sin zoom: el tunel, al otro lado, llega
-   destapandose (la transicion de la casa: js/welcome.js la deja apuntada),
-   asi que se lee como un solo corte suave. */
+/* Salida: el brillo de la bola crece hasta perder las sombras, y luego la
+   portada se funde. Los puntos del fondo se quedan: work llega sin la
+   transicion de la casa (que taparia tambien el fondo) y lo suyo aparece
+   encima de los puntos (.entrada, del <head>; manu, 2026-12-15). */
+body.entrando .eye .pupil{
+  --brillo: 150%;
+  transition: --brillo var(--brillar) ease-in;
+}
+.entrada body > :not(.dots){ animation: llegar var(--fundido) ease both; }
+@keyframes llegar{ from{ opacity:0; } }
+
 body.entrando .landing{
   opacity:0;
-  transition: opacity var(--fundido) ease;
+  transition: opacity var(--fundido) ease var(--brillar);
 }
 
 /* ============================================================
