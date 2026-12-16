@@ -104,8 +104,7 @@ if (cv && cv.getContext) {
   const T0 = sorteo();
 
   /* Y al irse se apunta por donde iba, para que la pagina siguiente siga
-     desde ahi y el fondo no salte (sobre todo de la portada a work, donde
-     los puntos se quedan: js/welcome.js). */
+     desde ahi y el fondo no salte. */
   let tAhora = T0;
   addEventListener('pagehide', () => {
     try { sessionStorage.setItem('fondo', String(tAhora)); } catch { /* sin almacenamiento, salta */ }

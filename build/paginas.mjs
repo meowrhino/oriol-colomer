@@ -360,8 +360,6 @@ try {
   back = !d && performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
   if (d?.carga) html.style.setProperty('--carga', d.carga);   // el color del loader, del dibujo
   if (back || d) html.classList.add('tapada');
-  // desde la bola de la portada: sin tapar, para que se queden los puntos (js/welcome.js)
-  if (sessionStorage.getItem('entrada')) { sessionStorage.removeItem('entrada'); html.classList.add('entrada'); }
 } catch {}
 window.revelada = ${preview ? 'false' : "'onpagereveal' in window"} ? new Promise((done) => addEventListener('pagereveal', (e) => {
   const vt = e.viewTransition;
