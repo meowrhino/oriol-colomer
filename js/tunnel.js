@@ -162,7 +162,9 @@ if (zona && lista && escena) {
         const a = li.querySelector('a');
         return {
           a, href: a.getAttribute('href'), fecha: li.dataset.date,
-          rotulo: a.querySelector('.t').childNodes[0].textContent.trim(),
+          // el titulo entero (la @ va en su propio span), sin el <small> del subtitulo
+          rotulo: [...a.querySelector('.t').childNodes].filter(n => n.nodeName !== 'SMALL')
+            .map(n => n.textContent).join('').trim(),
           pie: a.querySelector('.c').textContent.trim(),
         };
       });
