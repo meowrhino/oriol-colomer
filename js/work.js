@@ -111,22 +111,30 @@ if (lista) {
   const peek = matchMedia('(hover: none)').matches || lista.classList.contains('index--lab')
     ? null : document.getElementById('peek');
   if (peek) {
-    let actual = null;
+    let actual = null, raton = null;   // raton: donde esta el puntero, para el scroll
 
-    lista.addEventListener('pointerover', e => {
-      const a = e.target.closest('a[data-peek], a[data-peek-video]');
-      if (!a) return;
+    // ensena la portada de la fila que hay en `el` (o nada, si no es una fila)
+    const mirar = el => {
+      const a = el?.closest('a[data-peek], a[data-peek-video]');
+      if (!a || !lista.contains(a)) { peek.classList.remove('on'); return; }
       if (a !== actual) { actual = a; peek.replaceChildren(portada(a)); }
       peek.classList.add('on');
-    });
+    };
+    lista.addEventListener('pointerover', e => mirar(e.target));
     lista.addEventListener('pointerout', e => {
       if (!e.relatedTarget || !lista.contains(e.relatedTarget)) peek.classList.remove('on');
     });
     addEventListener('pointermove', e => {
+      raton = { x: e.clientX, y: e.clientY };
       if (!peek.classList.contains('on')) return;
       const x = Math.min(e.clientX + 24, innerWidth  - peek.offsetWidth  - 12);
       const y = Math.min(e.clientY + 24, innerHeight - peek.offsetHeight - 12);
       peek.style.transform = `translate(${x}px, ${y}px)`;
+    }, { passive: true });
+    // Con la rueda las filas pasan bajo un puntero quieto, y el navegador no
+    // manda pointerover hasta que el raton se mueve: se mira que fila queda debajo.
+    addEventListener('scroll', () => {
+      if (raton) mirar(document.elementFromPoint(raton.x, raton.y));
     }, { passive: true });
   }
 }
