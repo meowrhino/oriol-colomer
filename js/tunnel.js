@@ -290,7 +290,8 @@ if (zona && lista && escena) {
       }
 
       const visible = op > .003;
-      el.style.visibility = visible ? 'visible' : 'hidden';
+      // '' y no 'visible': la carta hereda, y se esconde con la pagina cuando la transicion la tapa
+      el.style.visibility = visible ? '' : 'hidden';
       if (el._video) { if (visible && el._video.paused) el._video.play().catch(() => {});
                        else if (!visible && !el._video.paused) el._video.pause(); }
       if (!visible) continue;
