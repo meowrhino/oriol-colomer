@@ -139,6 +139,14 @@ async function cargarSharp() {
   }
   return sharpCargado;
 }
+/* Una imagen que hace el build vale mientras la foto de la que sale sea la
+   misma: al lado guarda la huella (sha1) de esa foto, en <imagen>.sha1. Por
+   contenido y no por fecha: en la Action el checkout pone a todos los
+   ficheros la fecha del momento, y .cache/ se guarda entre publicaciones
+   (.github/workflows), asi que solo se rehacen las fotos nuevas o cambiadas. */
+const huella = abs => createHash('sha1').update(readFileSync(abs)).digest('hex');
+const vale = (cache, h) => existsSync(cache) && existsSync(cache + '.sha1') && readFileSync(cache + '.sha1', 'utf8') === h;
+
 const ogNom = rel => createHash('sha1').update(rel).digest('hex').slice(0, 12) + '.jpg';
 const ogHechas = new Map();   // foto → og/<nom>.jpg, las que estan
 async function hacerOgs(rels) {
@@ -146,14 +154,15 @@ async function hacerOgs(rels) {
   if (!sharp) return;
   for (const rel of rels) {
     if (!existsSync(join(ROOT, rel))) continue;
-    const cache = join(ROOT, '.cache', 'og', ogNom(rel));
-    if (!(existsSync(cache) && statSync(cache).mtimeMs >= statSync(join(ROOT, rel)).mtimeMs)) {
+    const cache = join(ROOT, '.cache', 'og', ogNom(rel)), h = huella(join(ROOT, rel));
+    if (!vale(cache, h)) {
       try {
         const m = medidas(rel);
         mkdirSync(dirname(cache), { recursive: true });
         await sharp(join(ROOT, rel))
           .resize(1200, 630, m && m.w / m.h >= 1.2 ? { fit: 'cover' } : { fit: 'contain', background: '#fafafa' })
           .flatten({ background: '#fafafa' }).jpeg({ quality: 85, mozjpeg: true }).toFile(cache);
+        writeFileSync(cache + '.sha1', h);
       } catch (e) { console.warn(`⚠ ${rel}: no se ha podido hacer su imagen para compartir (${e.message})`); continue; }
     }
     ogHechas.set(rel, `og/${ogNom(rel)}`);
@@ -173,12 +182,13 @@ async function hacerThumbs(rels) {
     const src = ['webp', 'jpg', 'jpeg', 'png'].map(e => rel.replace(/\.thumb\.webp$/, '.' + e))
       .find(f => existsSync(join(ROOT, f)));
     if (!src) continue;
-    const cache = join(THUMBS, rel);
-    if (!(existsSync(cache) && statSync(cache).mtimeMs >= statSync(join(ROOT, src)).mtimeMs)) {
+    const cache = join(THUMBS, rel), h = huella(join(ROOT, src));
+    if (!vale(cache, h)) {
       try {
         mkdirSync(dirname(cache), { recursive: true });
         await sharp(join(ROOT, src), { animated: true }).resize({ width: THUMB, withoutEnlargement: true })
           .webp({ quality: 82, effort: 6 }).toFile(cache);
+        writeFileSync(cache + '.sha1', h);
       } catch (e) { console.warn(`⚠ ${src}: no se ha podido hacer su miniatura (${e.message})`); continue; }
     }
     if (statSync(cache).size <= statSync(join(ROOT, src)).size * .85) thumbsHechas.add(rel);
