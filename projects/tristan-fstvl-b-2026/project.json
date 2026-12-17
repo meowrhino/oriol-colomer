@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/project.json",
+  "title": "TRISTÁN! @ FSTVL B 2026",
+  "date": "2026-09-19",
+  "client": "TRISTÁN!",
+  "tags": ["lx", "xy"],
+  "subheader": {
+    "en": "Lighting design & operation",
+    "es": "Diseño y operación de iluminación",
+    "ca": "Disseny i operació d'il·luminació"
+  },
+  "text": {
+    "en": [
+      "Lighting design and live operation for Tristán's show at FSTVL B (Barcelona), for his album tour with the Jazz Band Air. Done together with Clàudia Aguiló.",
+      "Our proposal consisted of a few lighting techniques that would interact with musicians present on stage: The most distinctive element of the show's lighting is a search light like the ones used in opera concerts. This light would be revealed a few songs into the concert. We made use of the light's mechanical parameters such as intensity, movement, iris aperture, zoom and strobe to give personality to the show. By using it we'd guide the crowd's focus onto the relevant moments or subjects for each part of the show."
+    ],
+    "es": [
+      "Diseño de iluminación y operación en directo para los shows de Tristán tanto en Sala Copérnico (Madrid, 12/02) como en Sala Apolo 2 (Barcelona, 19/02), para su gira de su nuevo álbum con la Jazz Band Air. Realizado junto a Clàudia Aguiló.",
+      "Nuestra propuesta consistió en unas cuantas técnicas de iluminación que interactuarían con los músicos en el escenario: El elemento más distintivo de la iluminación del show es un foco como los que se usan en conciertos de ópera. Este foco se revelaría unas cuantas canciones después de empezar el concierto. Hicimos uso de los parámetros mecánicos del foco como intensidad, movimiento, apertura del iris, zoom y strobe para darle personalidad al show. Usándolo guiaríamos la atención del público hacia los momentos o sujetos relevantes para cada parte del show."
+    ],
+    "ca": [
+      "Disseny d'il·luminació i operació en directe per als shows de Tristán tant a Sala Copérnico (Madrid, 12/02) com a Sala Apolo 2 (Barcelona, 19/02), per a la seva gira del seu nou àlbum amb la Jazz Band Air. Realitzat juntament amb Clàudia Aguiló.",
+      "La nostra proposta va consistir en unes quantes tècniques d'il·luminació que interactuarien amb els músics dalt de l'escenari: L'element més distintiu de la il·luminació del show és un focus com els que s'utilitzen en concerts d'òpera. Aquest focus es revelaria unes quantes cançons després de començar el concert. Vam fer ús dels paràmetres mecànics del focus com intensitat, moviment, obertura de l'iris, zoom i strobe per donar-li personalitat al show. Usant-lo guiaríem l'atenció del públic cap als moments o subjectes rellevants per a cada part del show."
+    ]
+  },
+  "credits": [
+    {"role": "lighting design", "name": "oriol colomer @oriolonbass & clàudia aguiló @claguilo"},
+    {"role": "video", "name": "@xaviprimnolla"},
+    {"role": "music", "name": "TRISTÁN! @tristanmushu"}
+  ],
+  "url": "https://youtu.be/VdKy0uKTUAs",
+  "cover": [
+    "thumb"
+  ]
+}

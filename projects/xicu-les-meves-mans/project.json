@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/project.json",
+  "title": "les meves mans – xicu",
+  "date": "2026-11-19",
+  "client": "xicu",
+  "tags": ["vs", "dc"],
+  "subheader": {
+    "en": "Creative direction",
+    "es": "Creative direction",
+    "ca": "Creative direction"
+  },
+  "text": {
+    "en": [
+      "Creative direction for xicu's 'les meves mans' music video."
+    ],
+    "es": [
+      "Dirección creativa del videoclip 'les meves mans' de xicu."
+    ],
+    "ca": [
+      "Direcció creativa del videoclip 'les meves mans' de xicu."
+    ]
+  },
+  "credits": [
+    
+    {"role": "direction & editing", "name": "arnau tous"},
+    {"role": "creative direction", "name": "oriol colomer & júlia vives"},
+    {"role": "camera", "name": "souto (@souto_____)"},
+    {"role": "color", "name": "pere neila"},
+    {"role": "music", "name": "xicu (@xicu__)"}
+  ],
+  "url": "https://www.youtube.com/watch?v=OekSfPx7c_M",
+  "cover": ["2"]
+}

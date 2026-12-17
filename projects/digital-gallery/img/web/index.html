@@ -4,40 +4,26 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>Unity Web Player | digital gallery</title>
+    <style>html { width: 100%; height: 100%; overflow: hidden; }</style>
   </head>
-  <body style="text-align: center; padding: 0; border: 0; margin: 0;">
-    <canvas id="unity-canvas" width=1920 height=1080 tabindex="-1" style="width: 1920px; height: 1080px; background: #231F20"></canvas>
-    <script src="Build/digital_gallery-Web_v0_4.loader.js"></script>
+  <body style="text-align: center; padding: 0; border: 0; margin: 0; background: transparent; width: 100%; height: 100%; overflow: hidden;">
+    <canvas id="unity-canvas" width=1920 height=1080 tabindex="-1" style="width: 100%; height: 100%; display: block; background: transparent"></canvas>
+    <div id="loading" style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); font-family: sans-serif; font-size: 14px; color: #888; pointer-events: none;">loading...</div>
+    <script src="Build/digital_gallery-Web_v0_6.loader.js"></script>
     <script>
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-        // Mobile device style: fill the whole browser client area with the game canvas:
-        var meta = document.createElement('meta');
-        meta.name = 'viewport';
-        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
-        document.getElementsByTagName('head')[0].appendChild(meta);
-
-        var canvas = document.querySelector("#unity-canvas");
-        canvas.style.width = "100%";
-        canvas.style.height = "100%";
-        canvas.style.position = "fixed";
-
-        document.body.style.textAlign = "left";
-
-      }
-
       createUnityInstance(document.querySelector("#unity-canvas"), {
         arguments: [],
-        dataUrl: "Build/digital_gallery-Web_v0_4.data",
-        frameworkUrl: "Build/digital_gallery-Web_v0_4.framework.js",
-        codeUrl: "Build/digital_gallery-Web_v0_4.wasm",
+        dataUrl: "Build/digital_gallery-Web_v0_6.data.unityweb",
+        frameworkUrl: "Build/digital_gallery-Web_v0_6.framework.js.unityweb",
+        codeUrl: "Build/digital_gallery-Web_v0_6.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "oriol colomer delgado",
         productName: "digital gallery",
         productVersion: "0.1.0",
-        // matchWebGLToCanvasSize: false, // Uncomment this to separately control WebGL canvas render size and DOM element size.
-        // devicePixelRatio: 1, // Uncomment this to override low DPI rendering on high DPI displays.
       }).then((unityInstance) => {
+        document.querySelector("#loading").style.display = "none";
       }).catch((message) => {
+        document.querySelector("#loading").style.display = "none";
         alert(message);
       });
     </script>

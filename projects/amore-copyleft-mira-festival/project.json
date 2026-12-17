@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/project.json",
+  "title": "AMORE live at MIRA 2026 - Presenting 'Copyleft'",
+  "date": "2026-11-07",
+  "client": "AMORE",
+  "tags": ["lx"],
+  "subheader": {
+    "en": "live lighting design & operation",
+    "es": "diseño y operación de iluminación en directo",
+    "ca": "disseny i operació d'il·luminació en directe"
+  },
+  "text": {
+    "en": [
+      "Live lighting design & operation with Clàuda Aguiló for AMORE's performance at MIRA 2026, presenting 'Copyleft'."
+    ],
+    "es": [
+      "Diseño y operación de iluminación en directo con Clàuda Aguiló para la actuación de AMORE en MIRA 2026, presentando 'Copyleft'."
+    ],
+    "ca": [
+      "Disseny i operació d'il·luminació en directe amb Clàuda Aguiló per a la actuació de AMORE a MIRA 2026, presentant 'Copyleft'."
+    ]
+  },
+  "credits": [
+    
+    {"role": "creative direction", "name": "AMORE & Virginia Martín"},
+    {"role": "choreography", "name": "Virginia Martín"},
+    {"role": "dancers", "name": "Vera Palomino, Violeta Martín, Camille Vidalenc"},
+    {"role": "live video production", "name": "Fomotrauma"},
+    {"role": "camera operator", "name": "Virginia Martín"},
+    {"role": "lighting design & operation", "name": "Oriol Colomer & Clàudia Aguiló"},
+    {"role": "lighting assistant", "name": "Nuria Lozano"},
+    {"role": "laser", "name": "Ana Harrison"},
+    {"role": "MUAH", "name": "Julieta Fernández"},
+    {"role": "MUAH assistant", "name": "Betania Romero, Paula Barjau"},
+    {"role": "styling", "name": "Agustina Piriz"},
+    {"role": "styling assistant", "name": "Lidia Lara Tomás"},
+    {"role": "video camera operator", "name": "Irene Blanch, Anxo Casal"},
+    {"role": "video edit", "name": "Fomotrauma, AMORE"},
+    {"role": "music", "name": "AMORE, mori"},
+    {"role": "special thanks", "name": "Rocío Llamazares, Laura Moreno, Whispernot"}
+  ],
+  "url": "https://www.youtube.com/watch?v=e_TjNkus0I4",
+  "cover": ["2"]
+}

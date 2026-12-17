@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/project.json",
+  "title": "Manual per a Especialistes - Socunbohemio",
+  "date": "2026-11-06",
+  "client": "Socunbohemio",
+  "tags": ["dc", "vs"],
+  "subheader": {
+    "en": "Creative direction & visualizers",
+    "es": "Dirección creativa y visualizadores",
+    "ca": "Direcció creativa i visualitzadors"
+  },
+  "text": {
+    "en": [
+      "Creative direction with Mònica Fornells for Socunbohemio's album 'Manual per a Especialistes'. Visualizer of the cover art for the band's single 'Què serà de mi?', designed by Martí Lladó."
+    ],
+    "es": [
+      "Dirección creativa con Mònica Fornells para el álbum 'Manual per a Especialistes' de Socunbohemio. Visualizer de la portada del single 'Què serà de mi?', diseñada por Martí Lladó."
+    ],
+    "ca": [
+      "Direcció creativa amb Mònica Fornells per a l'àlbum 'Manual per a Especialistes' de Socunbohemio. Visualizer de la portada del single 'Què serà de mi?', dissenyada per Martí Lladó."
+    ]
+  },
+  "credits": [
+    {"role": "creative direction", "name": "oriol colomer @oriolonbass & mònica fornells @_monicafornells"},
+    {"role": "graphic design", "name": "martí lladó @marti.llado"},
+    {"role": "music", "name": "socunbohemio @socunbohemio"}
+  ],
+  "cover": ["1"]
+}

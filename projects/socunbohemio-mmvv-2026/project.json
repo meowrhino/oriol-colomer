@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/project.json",
+  "title": "Mercat de Música Viva de Vic - Socunbohemio",
+  "date": "2026-09-16",
+  "client": "Socunbohemio",
+  "tags": ["lx", "vs"],
+  "subheader": {
+    "en": "Live direction: stage lighting and concert visuals",
+    "es": "Dirección de directo: iluminación y visuales del concierto",
+    "ca": "Direcció de directe: il·luminació i visuals del concert"
+  },
+  "text": {
+    "en": [
+      "Live direction for Socunbohemio's performance at the Mercat de Música Viva de Vic 2026, design and production of stage lighting and concert visuals."
+    ],
+    "es": [
+      "Dirección de directo de la actuación de Socunbohemio en el Mercat de Música Viva de Vic 2026, diseño y producción de la iluminación, visuales y realización del concierto."
+    ],
+    "ca": [
+      "Direcció de directe de l'actuació de Socunbohemio al Mercat de Música Viva de Vic 2026, disseny i producció de la il·luminació, visuals i la realització del concert."
+    ]
+  },
+  "credits": [
+    {"role": "creative direction", "name": "oriol colomer @oriolonbass & mònica fornells @_monicafornells"},
+    {"role": "live direction", "name": "oriol colomer @oriolonbass"},
+    {"role": "camera operator", "name": "macari de golferichs @macaridegolferichs"},
+    {"role": "music", "name": "socunbohemio @socunbohemio"}
+  ],
+  "cover": ["1"]
+}

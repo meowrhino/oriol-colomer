@@ -3,9 +3,7 @@
   "title": "LISTEN – lighting",
   "date": "2026-03-19",
   "client": "xicu",
-  "tags": [
-    "lx"
-  ],
+  "tags": ["lx"],
   "subheader": {
     "en": "Lighting design & operation",
     "es": "Diseño y operación de iluminación",
@@ -23,21 +21,9 @@
     ]
   },
   "credits": [
-    {
-      "role": "lighting design",
-      "name": "oriol colomer & clàudia aguiló"
-    }
+    {"role": "lighting design", "name": "oriol colomer & clàudia aguiló"}
   ],
   "url": "https://youtu.be/wzY41m8vtxs",
-  "cover": [
-    "thumb"
-  ],
-  "photos": [
-    "thumb",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5"
-  ]
+  "cover": ["thumb"],
+  "photos": ["thumb", "1", "2", "3", "4", "5"]
 }

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/project.json",
+  "title": "digital gallery",
+  "date": "2026-10-28",
+  "subheader": {
+    "en": "Interactive piece",
+    "es": "Pieza interactiva",
+    "ca": "Peça interactiva"
+  },
+  "text": {
+    "en": [
+      "this interactive installation displays a dynamic selection of images from my gallery, taken with an iPhone 13 Pro. the contents of the project update through time, so pictures might appear or disappear from the displayed pool of contents.",
+      "you can explore the space using w,a,s,d and dragging the mouse to look around. the gallery can be stretched spatially in each axis by using the scroll wheel and directional arrows. additionally, three audio drones can be heard which modulate in pitch depending on the stretch factor of each axis.",
+      "the project was developed in Unity 6.5 and the sound generated using Ableton Live 11."
+      
+    ],
+    "es": [
+      "esta instalación interactiva muestra una selección dinámica de imágenes de mi galería, tomadas con un iPhone 13 Pro. el contenido del proyecto se actualiza con el tiempo, por lo que las imágenes pueden aparecer o desaparecer del conjunto de contenidos mostrados.",
+      "se puede explorar el espacio usando w,a,s,d y arrastrando el ratón para mirar alrededor. la galería puede estirarse espacialmente en cada eje usando el scroll del mouse y las flechas direccionales. además, se pueden escuchar tres drones de audio que modulan en tono dependiendo del factor de transformación de cada eje.",
+      "el proyecto se desarrolló en Unity 6.5 y el sonido generado usando Ableton Live 11."
+    ],
+    "ca": [
+      "aquesta instal·lació interactiva mostra una selecció dinàmica d'imatges de la meva galeria, preses amb un iPhone 13 Pro. el contingut del projecte s'actualitza amb el temps, de manera que les imatges poden aparèixer o desaparèixer del conjunt de continguts mostrats.",
+      "es pot explorar l'espai utilitzant w,a,s,d i arrossegant el ratolí per mirar al voltant. la galeria es pot estirar espacialment en cada eix utilitzant la roda del mouse i les fletxes direccionals. a més, es poden escoltar tres drons d'àudio que modulen en to depenent del factor de transformació de cada eix.",
+      "el projecte es va desenvolupat en Unity 6.5 i el so generat utilitzant Ableton Live 11."
+
+    ]
+  },
+  "url": "https://oriolcolomerdelgado.com/lab/digital-gallery/",
+  "cover": [
+    "thumb"
+  ]
+}

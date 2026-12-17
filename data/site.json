@@ -20,7 +20,7 @@
   ],
   "autoEnter": 8000,
   "tunnel": {
-    "card": 42,
+    "card": 48,
     "cardMobile": 76
   },
   "tagline": {
@@ -32,20 +32,31 @@
     "work": {
       "name": "work",
       "projects": [
+        "xicu-les-meves-mans",
+        "amore-copyleft-mira-festival",
+        "socunbohemio-manual-x-especialistes",
+        "digital-gallery-work",
+        "tristan-fstvl-b-2026",
+        "ciutat-blanco-envidia",
         "liquid-latex-rmx-llum",
-        "el-nino-bola-mori",
-        "la-roda-ouineta",
+        "mori-el-nino-bola",
+        "ouineta-la-roda",
         "raly-a0-tour",
+        "tristan-sala-apolo-2026",
         "xicu-listen-lighting",
         "xicu-listen-promo",
         "xicu-listen-visualizers",
         "gavinamp3-sempre-instint-tour",
         "xicu-listen-u-n-me-bby",
+        "jimena-amarillo-razzmatazz-2025",
+        "silvestrecatapulta-visuals",
         "lechatelier-sala-apolo-2025",
+        "080-beyondcrafts",
+        "allergiques-mmvv-2025",
         "radio-coral-cabiria",
         "arxiu-archive",
-        "ballet-electronic",
         "estat-dalarma-merce",
+        "ballet-electronic",
         "amore-razzmatazz-2",
         "gradients",
         "2025-carles-castano"
@@ -54,8 +65,7 @@
     "lab": {
       "name": "lab",
       "projects": [
-        "digital-gallery",
-        "commexp"
+        "digital-gallery"
       ]
     }
   },
