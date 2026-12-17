@@ -80,6 +80,11 @@
       "es": "ver",
       "ca": "veure"
     },
+    "link": {
+      "en": "link",
+      "es": "link",
+      "ca": "link"
+    },
     "all": {
       "en": "all",
       "es": "todo",

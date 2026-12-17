@@ -684,7 +684,7 @@ ${escenario}  <div class="side">
       <div class="body">
 ${parrafos.map(x => `        <p>${esc(x)}</p>`).join('\n')}
       </div>
-      ${p.url && !yt ? `<a class="watch" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t(site.menu.watch, lang))} →</a>` : ''}
+      ${p.url && !yt ? `<a class="watch" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t(site.menu.link, lang))} →</a>` : ''}
     </div>
 ${credits}
     <!-- Al pie del bloque del texto, en dos lineas: anterior y siguiente,

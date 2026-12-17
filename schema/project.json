@@ -84,7 +84,7 @@
     "url": {
       "type": "string",
       "pattern": "^https?://",
-      "description": "De YouTube: sale el vídeo, el primero. Otra: un enlace \"Watch →\"."
+      "description": "De YouTube: sale el vídeo, el primero. Otra: un enlace \"link →\"."
     },
     "cover": {
       "type": "array",
